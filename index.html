@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestra Historia</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-content">
+      <p class="subtitle">Para mi pepita favorita</p>
+      <h1>Nuestra Historia</h1>
+      <p class="intro">Desde el 21 de octubre hasta hoy, 18 de diciembre, cada conversación contigo se ha vuelto mi recuerdo favorito.</p>
+
+      <div class="counter-box">
+        <p class="counter-title">Conversando desde el 21 de octubre:</p>
+        <div id="countdown" class="counter">
+          <div><span id="days">0</span><small>Días</small></div>
+          <div><span id="hours">0</span><small>Horas</small></div>
+          <div><span id="minutes">0</span><small>Min</small></div>
+          <div><span id="seconds">0</span><small>Seg</small></div>
+        </div>
+      </div>
+
+      <a href="#timeline" class="scroll-btn">Ver recuerdos ↓</a>
+    </div>
+  </header>
+
+  <main id="timeline" class="timeline-section">
+    <div class="timeline-line"></div>
+
+    <article class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <span class="date">21 de Octubre, 2026</span>
+        <h2>El día que empezamos a hablar</h2>
+        <img src="./assets/4.jpeg" alt="El día que empezamos a hablar" onerror="this.style.display='none'">
+        <p>Desde ese primer mensaje cambió la rutina. Sin saberlo, estabas por volverte mi notificación favorita.</p>
+      </div>
+    </article>
+
+    <article class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <span class="date">Noviembre, 2026</span>
+        <h2>Semanas de charlas sin fin</h2>
+        <img src="./assets/2.jpeg" alt="Semanas de charlas sin fin" onerror="this.style.display='none'">
+        <p>Entre audios, risas, anécdotas y planes pendientes, cada día se fue sintiendo más cerca.</p>
+      </div>
+    </article>
+
+    <article class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <span class="date">Diciembre, 2026</span>
+        <h2>Seguimos sumando momentos</h2>
+        <img src="./assets/3.jpeg" alt="Seguimos sumando momentos" onerror="this.style.display='none'">
+        <p>Cada detalle contigo hace que los días se sientan más ligeros y especiales.</p>
+      </div>
+    </article>
+
+    <article class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <span class="date">18 de Diciembre, 2026</span>
+        <h2>58 días después</h2>
+        <img src="./assets/1.jpeg" alt="18 de Diciembre" onerror="this.style.display='none'">
+        <p>Cerrando este primer tramo con ganas de seguir llenando esta historia contigo.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer reveal">
+    <h2>Y esto recién empieza...</h2>
+    <p>Gracias por ser tú, por tu paciencia, tus risas y por hacer mis días mucho más felices. Te amo muchisimo.</p>
+    <button id="loveBtn" class="love-btn">Toca aquí ❤️</button>
+    <p id="secretMsg" class="secret-msg hidden">Prometo seguir llenando esta línea de tiempo contigo mi amor lindo te amooooooo :3.</p>
+  </footer>
+
+  <div id="hearts-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
